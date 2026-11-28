@@ -1,0 +1,31 @@
+# Navela Admin Lite
+
+> MIT admin kit for SaaS and internal systems. Portuguese is the default. This repository is Lite only. Pro is a separate commercial product and is not in this tree.
+
+Demo sign-in: `ana.costa@demo.navela` / `navela-demo`.
+
+## Docs
+
+- [Index](docs/README.md)
+- [Install](docs/en/install.md)
+- [Lite and Pro](docs/en/lite-vs-pro.md)
+- [Theming](docs/en/theming.md)
+- [i18n](docs/en/i18n.md)
+- [AuthAdapter](docs/en/auth.md)
+- [Payments](docs/en/payments.md)
+
+The same topics exist in `docs/pt-BR/` and `docs/es/`.
+
+## Rules
+
+- Stack: Next.js 16 App Router, React 19, TypeScript, Tailwind CSS v4, shadcn/ui. Read `node_modules/next/dist/docs/` before using a Next.js API. Routing uses `src/proxy.ts`. Cache Components are on.
+- Locales: `pt-BR` (default, no prefix), `es`, `en`. Strings live in `messages/`. Run `npm run check:i18n` after editing them.
+- This tree has no `src/pro`, no `src/components/pro`, and no webhook route. Do not add those paths here.
+- Palette: Navela (paper, ink, terracotta), with light, dark, and system. Tokens are in `src/app/globals.css`.
+- Auth goes through `AuthAdapter` in `src/lib/auth/store.ts`. Sessions are iron-session cookies. Production requires `AUTH_SECRET` of 32 or more characters.
+- Do not commit `.env` or API keys.
+- `LICENSE` is MIT for this tree. The Navela trademark is not included.
+
+## Commands
+
+`npm run dev`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run check:i18n`, `npm run check:tiers`, `npm run check:audit`, `npm run build`.

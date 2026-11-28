@@ -1,0 +1,25 @@
+---
+description: Lite and Pro folder boundary
+globs: src/**/*.ts,src/**/*.tsx
+alwaysApply: false
+---
+
+# Lite vs Pro
+
+Lite (future public MIT extract):
+
+- `src/app/[locale]/(auth)`
+- `src/app/[locale]/(app)/(lite)`
+- `src/components/ui`, `src/components/shell`, `src/components/br`, `src/components/brand`
+- `src/lib/auth`, `src/lib/br`, `src/lib/seed`, `src/i18n`
+
+Pro (stays in this private repo):
+
+- `src/app/[locale]/(app)/(pro)`
+- `src/components/pro`
+- `src/pro`
+- `src/app/api/webhooks`
+
+A file outside the Pro paths must not import `@/pro` or `@/components/pro`. Navigation may list a Pro href as data in `src/lib/nav.ts`. `kitTier()` hides those links when `NEXT_PUBLIC_NAVELA_TIER=lite`.
+
+Run `npm run check:tiers` after moving a module across the boundary.

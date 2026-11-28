@@ -1,0 +1,13 @@
+---
+description: Translation rules for Navela Admin
+globs: messages/**/*.json,src/**/*.tsx,src/**/*.ts
+alwaysApply: false
+---
+
+# i18n
+
+- Every user-visible string goes through next-intl. Add the key to pt-BR, es, and en in the same change.
+- Use `useTranslations` in client components and pass ICU placeholders (`{name}`, `{count}`) instead of concatenating.
+- Format money with `formatMoney` and dates with `formatDate` / `formatDateTime` from `src/lib/format.ts`, using the active locale.
+- Do not invent a fourth locale. The set is `pt-BR`, `es`, and `en`.
+- Run `npm run check:i18n` after editing message files. It fails when the key trees differ.

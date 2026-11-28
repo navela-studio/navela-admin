@@ -1,0 +1,626 @@
+{
+  "nav": {
+    "general": "Geral",
+    "brasil": "Brasil",
+    "account": "Conta",
+    "dashboard": "Visão geral",
+    "users": "Clientes",
+    "forms": "Formulários",
+    "billing": "Cobrança",
+    "blank": "Em branco",
+    "empty": "Estados vazios",
+    "settings": "Ajustes",
+    "profile": "Perfil",
+    "lgpd": "LGPD",
+    "payments": "Pagamentos",
+    "nfe": "NF-e",
+    "pro": "Pro",
+    "studio": "Navela Studio",
+    "collapse": "Recolher",
+    "expand": "Expandir",
+    "product": "Produto",
+    "analytics": "Analytics",
+    "crm": "CRM",
+    "commerce": "Loja",
+    "finance": "Financeiro",
+    "kanban": "Kanban",
+    "roles": "Papéis",
+    "invoices": "Faturas",
+    "onboarding": "Onboarding",
+    "audit": "Auditoria",
+    "maintenance": "Manutenção",
+    "primary": "Principal"
+  },
+  "shell": {
+    "openMenu": "Abrir menu",
+    "menu": "Menu",
+    "search": "Buscar ou ir para…",
+    "logout": "Sair",
+    "skip": "Ir para o conteúdo",
+    "language": "Idioma"
+  },
+  "command": {
+    "placeholder": "Buscar páginas, tema ou idioma",
+    "empty": "Nada encontrado",
+    "navigation": "Navegação",
+    "theme": "Tema",
+    "language": "Idioma",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "palette": "Paleta",
+    "navela": "Navela",
+    "neutral": "Neutra"
+  },
+  "auth": {
+    "panelTitle": "O painel do produto, já em português.",
+    "panelOne": "pt-BR, espanhol e inglês na mesma base.",
+    "panelTwo": "CPF, CNPJ, CEP, Pix e boleto no fluxo.",
+    "panelThree": "AGENTS.md e regras do Cursor para estender o kit.",
+    "studio": "Navela Studio · navela.studio",
+    "loginTitle": "Entrar",
+    "loginBody": "Acesse o workspace de demonstração.",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome",
+    "confirm": "Confirmar senha",
+    "submitting": "Enviando…",
+    "loginSubmit": "Entrar",
+    "forgot": "Esqueci a senha",
+    "needAccount": "Criar conta",
+    "demoTitle": "Conta de demonstração",
+    "demoBody": "ana.costa@demo.navela · senha inicial navela-demo. Também existem bruno.lima e camila.rocha no mesmo domínio.",
+    "invalid": "E-mail ou senha não conferem.",
+    "registerTitle": "Criar conta",
+    "registerBody": "A conta fica neste ambiente de demonstração. Nada é enviado para um serviço externo.",
+    "registerSubmit": "Criar conta",
+    "taken": "Este e-mail já está em uso.",
+    "haveAccount": "Já tem conta?",
+    "forgotTitle": "Recuperar senha",
+    "forgotBody": "O adaptador de demonstração não envia e-mail. Se a conta existir, o link aparece aqui.",
+    "forgotSent": "Se o e-mail existir, a redefinição está pronta.",
+    "forgotDemoLink": "Abrir o link de demonstração",
+    "forgotSubmit": "Gerar link",
+    "backToLogin": "Voltar ao login",
+    "resetTitle": "Nova senha",
+    "resetBody": "Escolha uma senha com pelo menos 8 caracteres.",
+    "resetInvalid": "Este link expirou ou não é válido.",
+    "resetSubmit": "Salvar senha"
+  },
+  "fields": {
+    "required": "Preencha este campo.",
+    "invalid": "Valor inválido.",
+    "min": "Use pelo menos o mínimo pedido.",
+    "mismatch": "As senhas não conferem."
+  },
+  "dashboard": {
+    "hello": "Olá, {name}",
+    "description": "Receita, clientes e o que aconteceu no workspace de demonstração.",
+    "mrr": "Receita recorrente",
+    "customers": "Clientes",
+    "pendingPix": "Pix em aberto",
+    "churn": "Cancelamento",
+    "delta": "{value} no mês",
+    "newCustomers": "{count} novos no mês",
+    "pendingHint": "Aguardando pagamento",
+    "churnHint": "Nos últimos 30 dias",
+    "revenue": "Receita",
+    "range": "Últimos 12 meses",
+    "activity": "Atividade",
+    "recent": "Clientes recentes",
+    "colCustomer": "Cliente",
+    "colDocument": "Documento",
+    "colCity": "Cidade",
+    "colStatus": "Status",
+    "kinds": {
+      "pixPaid": "Pix de {amount} recebido de {name}",
+      "invited": "{name} foi convidado",
+      "boletoExpired": "Boleto de {amount} de {name} venceu",
+      "customerAdded": "{name} entrou na base"
+    },
+    "status": {
+      "active": "Ativo",
+      "invited": "Convidado",
+      "suspended": "Suspenso"
+    }
+  },
+  "users": {
+    "title": "Clientes",
+    "description": "Pessoa física e jurídica, com filtro por status e documento.",
+    "search": "Buscar nome, e-mail, cidade ou documento",
+    "statusLabel": "Status",
+    "statusAll": "Todos os status",
+    "typeLabel": "Tipo",
+    "typeAll": "PF e PJ",
+    "status": {
+      "active": "Ativo",
+      "invited": "Convidado",
+      "suspended": "Suspenso"
+    },
+    "type": {
+      "pf": "Pessoa física",
+      "pj": "Pessoa jurídica"
+    },
+    "colCustomer": "Cliente",
+    "colDocument": "Documento",
+    "colType": "Tipo",
+    "colCity": "Cidade",
+    "colStatus": "Status",
+    "colSince": "Desde",
+    "emptyTitle": "Nenhum resultado",
+    "empty": "Nenhum cliente com esses filtros.",
+    "clear": "Limpar filtros",
+    "count": "{count} clientes",
+    "prev": "Anterior",
+    "next": "Próxima"
+  },
+  "forms": {
+    "title": "Formulários",
+    "description": "Cadastro com máscara, validação e busca de CEP. Nada sai deste navegador.",
+    "pj": "Pessoa jurídica",
+    "pf": "Pessoa física",
+    "name": "Nome",
+    "email": "E-mail",
+    "street": "Logradouro",
+    "neighborhood": "Bairro",
+    "city": "Cidade",
+    "state": "UF",
+    "submit": "Validar demonstração",
+    "preview": "Leitura",
+    "unnamed": "Sem nome",
+    "phoneLabel": "Telefone",
+    "amount": "Valor",
+    "validNote": "CPF, CNPJ e telefone usam os mesmos validadores do servidor.",
+    "saved": "Demonstração válida. Nenhum dado foi enviado."
+  },
+  "br": {
+    "cpf": "CPF",
+    "cpfInvalid": "CPF inválido.",
+    "cpfHint": "11 dígitos, com os verificadores.",
+    "cnpj": "CNPJ",
+    "cnpjInvalid": "CNPJ inválido.",
+    "cnpjHint": "14 dígitos, com os verificadores.",
+    "cep": "CEP",
+    "cepMissing": "CEP não encontrado.",
+    "cepUnavailable": "A consulta ao ViaCEP não respondeu.",
+    "cepLoading": "Consultando o CEP…",
+    "cepHint": "Ao sair do campo, o endereço é preenchido pelo ViaCEP.",
+    "phone": "Telefone",
+    "phoneInvalid": "Telefone inválido.",
+    "phoneHint": "DDD + número, fixo ou celular.",
+    "money": "Valor",
+    "moneyHint": "Os dígitos entram como centavos."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "description": "Preferências deste navegador. O idioma da interface segue o endereço.",
+    "saved": "Ajustes salvos neste navegador.",
+    "workspace": "Workspace",
+    "workspaceName": "Nome",
+    "currencyNote": "A visão geral de demonstração permanece em real. Conversão de moeda não faz parte deste marco.",
+    "preferences": "Preferências",
+    "language": "Idioma",
+    "theme": "Tema",
+    "notifications": "Avisos",
+    "product": "Produto",
+    "billing": "Cobrança",
+    "security": "Segurança",
+    "localNote": "Estes interruptores só ficam guardados neste navegador.",
+    "save": "Salvar"
+  },
+  "profile": {
+    "title": "Perfil",
+    "description": "Os dados vêm da sessão de demonstração.",
+    "roles": {
+      "admin": "Administração",
+      "member": "Membro",
+      "billing": "Financeiro"
+    },
+    "saved": "Nome atualizado.",
+    "passwordSaved": "Senha atualizada.",
+    "identity": "Identidade",
+    "save": "Salvar nome",
+    "password": "Senha",
+    "current": "Senha atual",
+    "passwordInvalid": "A senha atual não confere.",
+    "updatePassword": "Atualizar senha"
+  },
+  "billing": {
+    "title": "Cobrança",
+    "description": "Tela estática do plano do produto do seu cliente. A cobrança com provedor fica na Pro.",
+    "staticNote": "Interface estática do Lite. A cobrança com provedor fica na Pro.",
+    "current": "Plano atual",
+    "plan": "Estúdio",
+    "cycle": "por mês",
+    "seats": "5 assentos. Renovação ilustrativa em 1º de dezembro.",
+    "method": "Meio de pagamento",
+    "methodNote": "Cartão fictício, só para a composição da tela.",
+    "invoices": "Faturas",
+    "colNumber": "Número",
+    "colDate": "Data",
+    "colAmount": "Valor",
+    "colStatus": "Situação",
+    "paid": "Paga"
+  },
+  "errors": {
+    "notFoundTitle": "Esta página não existe",
+    "notFoundBody": "O endereço não corresponde a nenhuma tela do kit.",
+    "goDashboard": "Ir para a visão geral",
+    "serverTitle": "Algo quebrou por aqui",
+    "serverBody": "A tela de erro faz parte do kit. Nenhum detalhe interno é mostrado.",
+    "retry": "Tentar de novo"
+  },
+  "consent": {
+    "title": "Cookies deste demo",
+    "body": "O essencial permanece ligado. Analítica e marketing são opcionais e ficam só neste navegador.",
+    "customize": "Preferências",
+    "reject": "Recusar opcionais",
+    "accept": "Aceitar"
+  },
+  "lgpd": {
+    "title": "Privacidade",
+    "description": "Preferências de consentimento e o caminho para pedir uma cópia ou a exclusão dos dados.",
+    "disclaimer": "Texto-modelo do kit. Não é aconselhamento jurídico.",
+    "necessary": "Essenciais",
+    "necessaryBody": "Sessão e preferências de interface. Sempre ligados.",
+    "analytics": "Analítica",
+    "analyticsBody": "Medição de uso, se você ligar.",
+    "marketing": "Marketing",
+    "marketingBody": "Mensagens sobre o produto, se você ligar.",
+    "save": "Salvar preferências",
+    "saved": "Preferências guardadas neste navegador.",
+    "requestLink": "Pedir exportação ou exclusão",
+    "requestTitle": "Solicitação de dados",
+    "requestBody": "O pedido gera um protocolo local. Nenhum e-mail é enviado.",
+    "export": "Exportar",
+    "delete": "Excluir",
+    "email": "E-mail",
+    "message": "Mensagem",
+    "requestInvalid": "Revise o e-mail e escreva pelo menos uma frase.",
+    "protocol": "Protocolo {protocol}",
+    "requestSubmit": "Registrar pedido"
+  },
+  "payments": {
+    "title": "Pagamentos",
+    "description": "Pix, boleto e cartão atrás da mesma interface de provedor.",
+    "stubNote": "Asaas e Mercado Pago continuam stubs. Nenhuma chave deles é lida.",
+    "providers": {
+      "asaas": "Asaas",
+      "mercadopago": "Mercado Pago",
+      "stripe": "Stripe"
+    },
+    "methods": {
+      "pix": "Pix",
+      "boleto": "Boleto",
+      "card": "Cartão"
+    },
+    "descriptionLabel": "Descrição",
+    "defaultDescription": "Cobrança de demonstração",
+    "payer": "Pagador",
+    "email": "E-mail",
+    "simulate": "Simular cobrança",
+    "created": "Cobrança simulada.",
+    "colCustomer": "Cliente",
+    "colMethod": "Meio",
+    "colAmount": "Valor",
+    "colStatus": "Status",
+    "status": {
+      "paid": "Pago",
+      "pending": "Pendente",
+      "expired": "Expirado",
+      "refunded": "Estornado",
+      "failed": "Falhou"
+    },
+    "detail": "Detalhe",
+    "expires": "Expira em {when}",
+    "copied": "Código copiado.",
+    "copy": "Copiar código",
+    "due": "Vencimento {when}",
+    "cardStub": "O cartão só registra o estado. A coleta do número fica para o marco do provedor.",
+    "markPaid": "Marcar pago",
+    "markExpired": "Marcar expirado",
+    "markRefunded": "Marcar estornado",
+    "stripeMissing": "Stripe está em modo de teste, mas STRIPE_SECRET_KEY não está definida. Nenhuma cobrança sai. O webhook de exemplo abaixo assina e confere o evento neste processo.",
+    "stripeReady": "Stripe em modo de teste. A chave sk_test_ está presente e as cobranças vão para a API de teste.",
+    "stripeLive": "A chave parece ser de produção. O kit recusa sk_live_ e rk_live_.",
+    "methodRule": "Cartão em BRL ou USD. Pix e boleto só em BRL, que é o que a Stripe aceita no Brasil.",
+    "createStripe": "Criar na Stripe teste",
+    "fixtureHint": "Os botões assinam um evento de fixture e só então mudam o estado.",
+    "signatureOk": "Assinatura do webhook conferida.",
+    "cardNote": "O número do cartão não passa por este servidor. O estado muda quando o webhook chega.",
+    "errors": {
+      "invalid": "Não foi possível criar a cobrança.",
+      "not_configured": "Defina STRIPE_SECRET_KEY com uma chave sk_test_.",
+      "live_key": "Chave de produção recusada.",
+      "method_currency": "Pix e boleto exigem BRL.",
+      "missing": "Cobrança não encontrada.",
+      "stripe": "A Stripe recusou a chamada de teste."
+    },
+    "origin": {
+      "stub": "Stub local",
+      "fixture": "Fixture local, sem chamada à API",
+      "api": "Stripe, modo de teste"
+    }
+  },
+  "nfe": {
+    "eyebrow": "Somente interface",
+    "title": "Notas fiscais",
+    "description": "Lista e detalhe de uma NF-e fictícia, com campos de imposto para o layout.",
+    "mock": "O Navela Admin não emite, transmite, assina nem guarda nota fiscal. Esta tela é um mock.",
+    "number": "Número",
+    "customer": "Destinatário",
+    "total": "Total",
+    "status": "Situação",
+    "statuses": {
+      "authorized": "Autorizada",
+      "pending": "Pendente",
+      "cancelled": "Cancelada"
+    },
+    "detail": "Detalhe",
+    "series": "Série {series}",
+    "document": "Documento"
+  },
+  "blank": {
+    "title": "Página em branco",
+    "description": "Um ponto de partida dentro do shell. Copie esta rota quando for criar uma tela nova.",
+    "canvas": "O conteúdo entra aqui.",
+    "hint": "Sem dados de exemplo. Só o layout, o tema e a navegação."
+  },
+  "empty": {
+    "title": "Estados vazios",
+    "description": "Os vazios do kit, para o primeiro uso, a busca e a lista sem itens.",
+    "demo": "Demonstração. Nada foi criado.",
+    "customers": {
+      "label": "Primeiro uso",
+      "title": "Nenhum cliente ainda",
+      "body": "Convide alguém ou importe uma lista para a tabela deixar de estar vazia.",
+      "action": "Convidar"
+    },
+    "search": {
+      "label": "Busca",
+      "title": "Nada com esses filtros",
+      "body": "Troque o termo ou limpe os filtros para voltar à lista.",
+      "action": "Limpar filtros"
+    },
+    "inbox": {
+      "label": "Avisos",
+      "title": "Caixa vazia",
+      "body": "Quando o workspace tiver movimento, os avisos aparecem aqui.",
+      "action": "Atualizar"
+    },
+    "files": {
+      "label": "Arquivos",
+      "title": "Nenhum arquivo",
+      "body": "Solte um arquivo aqui ou escolha um do computador.",
+      "action": "Enviar arquivo"
+    },
+    "chart": {
+      "label": "Série",
+      "title": "Sem movimento ainda",
+      "body": "O gráfico entra neste espaço quando houver um período com dados.",
+      "action": "Ver período"
+    }
+  },
+  "pro": {
+    "lockedTitle": "Esta tela é do Pro",
+    "lockedBody": "Com NEXT_PUBLIC_NAVELA_TIER=lite ela fica atrás deste aviso. No recorte público, a pasta some do repositório."
+  },
+  "common": {
+    "close": "Fechar"
+  },
+  "palette": {
+    "label": "Paleta",
+    "navela": "Navela",
+    "neutral": "Neutra"
+  },
+  "demo": {
+    "banner": "Demonstração. Nomes, valores e eventos desta tela são fictícios e não movimentam dinheiro, nota ou permissão real."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Visitas, ativação e de onde as pessoas chegam. Série ilustrativa de doze meses.",
+    "visitors": "Visitas",
+    "visitorsHint": "+12% no mês",
+    "activation": "Ativação",
+    "activationHint": "Conta criada e primeiro uso",
+    "retention": "Retenção",
+    "retentionHint": "Volta em 30 dias",
+    "nps": "NPS",
+    "npsHint": "Pesquisa de demonstração",
+    "series": "Visitas",
+    "range": "Últimos 12 meses",
+    "channels": "Canais",
+    "pages": "Páginas",
+    "colPage": "Página",
+    "colViews": "Visitas",
+    "channel": {
+      "organic": "Orgânico",
+      "direct": "Direto",
+      "referral": "Indicação",
+      "email": "E-mail"
+    }
+  },
+  "crm": {
+    "title": "CRM",
+    "description": "Funil e negócios em andamento de um estúdio fictício.",
+    "deals": "Negócios",
+    "colDeal": "Conta",
+    "colStage": "Etapa",
+    "colValue": "Valor",
+    "colOwner": "Responsável",
+    "stage": {
+      "lead": "Lead",
+      "qualified": "Qualificado",
+      "proposal": "Proposta",
+      "won": "Ganho"
+    }
+  },
+  "commerce": {
+    "title": "Loja",
+    "description": "Pedidos e produtos de uma vitrine de demonstração.",
+    "orders": "Pedidos",
+    "ordersHint": "No mês",
+    "aov": "Ticket médio",
+    "aovHint": "Pedidos pagos",
+    "revenue": "Receita",
+    "revenueHint": "Bruta, sem imposto",
+    "refunds": "Estornos",
+    "refundsHint": "Sobre os pedidos",
+    "top": "Produtos",
+    "recent": "Pedidos recentes",
+    "colProduct": "Produto",
+    "colUnits": "Unidades",
+    "colOrder": "Pedido",
+    "colAmount": "Valor",
+    "colStatus": "Situação",
+    "units": "{count} un.",
+    "product": {
+      "p1": "Kit cerâmica",
+      "p2": "Assinatura estúdio",
+      "p3": "Aula avulsa"
+    },
+    "status": {
+      "paid": "Pago",
+      "packing": "Separando",
+      "shipped": "Enviado",
+      "cancelled": "Cancelado"
+    }
+  },
+  "finance": {
+    "title": "Financeiro",
+    "description": "A receber, Pix em aberto e boletos. Nenhum valor foi cobrado.",
+    "toReceive": "A receber",
+    "toReceiveHint": "Em aberto",
+    "pixOpen": "Pix em aberto",
+    "pixOpenHint": "Aguardando",
+    "boletoDue": "Boletos a vencer",
+    "boletoDueHint": "Próximos 15 dias",
+    "received": "Recebido",
+    "receivedHint": "No mês",
+    "rows": "Lançamentos",
+    "colParty": "Conta",
+    "colMethod": "Meio",
+    "colDue": "Vencimento",
+    "colStatus": "Situação",
+    "method": {
+      "pix": "Pix",
+      "boleto": "Boleto"
+    },
+    "status": {
+      "pending": "Pendente",
+      "overdue": "Vencido",
+      "received": "Recebido"
+    }
+  },
+  "kanban": {
+    "title": "Kanban",
+    "description": "Quadro de um ciclo de produto. Mover o cartão só muda esta tela.",
+    "todo": "A fazer",
+    "doing": "Em andamento",
+    "review": "Revisão",
+    "done": "Feito",
+    "move": "Avançar",
+    "card": {
+      "c1": "Revisar a cópia da home",
+      "c2": "Conferir a máscara de CNPJ",
+      "c3": "Fechar a paleta neutra",
+      "c4": "Testar o filtro de clientes",
+      "c5": "Escrever o vazio de faturas",
+      "c6": "Ajustar o gráfico de receita",
+      "c7": "Revisar o texto de LGPD",
+      "c8": "Preparar a demo do quadro"
+    },
+    "owner": {
+      "c1": "Ana",
+      "c2": "Bruno",
+      "c3": "Ana",
+      "c4": "Bruno",
+      "c5": "Camila",
+      "c6": "Ana",
+      "c7": "Camila",
+      "c8": "Bruno"
+    }
+  },
+  "roles": {
+    "title": "Papéis",
+    "description": "Matriz de permissões de demonstração. Marcar uma caixa não grava nada.",
+    "permission": "Permissão",
+    "saved": "Demonstração. A matriz não foi salva.",
+    "role": {
+      "admin": "Administração",
+      "member": "Membro",
+      "billing": "Financeiro",
+      "support": "Suporte"
+    },
+    "perm": {
+      "customers": "Clientes",
+      "billing": "Cobrança",
+      "settings": "Ajustes",
+      "roles": "Papéis",
+      "audit": "Auditoria"
+    }
+  },
+  "invoices": {
+    "title": "Faturas",
+    "description": "Faturas do produto, separadas da NF-e. Nenhuma foi enviada.",
+    "colNumber": "Número",
+    "colCustomer": "Cliente",
+    "colStatus": "Situação",
+    "detail": "Detalhe",
+    "status": {
+      "paid": "Paga",
+      "open": "Aberta",
+      "overdue": "Vencida",
+      "void": "Anulada"
+    },
+    "sku": {
+      "plan": "Plano",
+      "seat": "Assento extra",
+      "addon": "Complemento"
+    }
+  },
+  "onboarding": {
+    "title": "Onboarding",
+    "description": "Os quatro passos de um workspace novo. Nada é criado ao avançar.",
+    "progress": "Passo {current} de {total}",
+    "next": "Continuar",
+    "back": "Voltar",
+    "done": "Concluído",
+    "step": {
+      "workspace": {
+        "title": "Nomeie o workspace",
+        "body": "Um nome curto, o fuso e a moeda de exibição. Aqui fica só o texto."
+      },
+      "team": {
+        "title": "Convide o time",
+        "body": "Administração, financeiro e suporte. Os convites desta tela não saem."
+      },
+      "billing": {
+        "title": "Escolha como cobrar",
+        "body": "Pix, boleto ou cartão. O provedor de verdade entra no próximo marco."
+      },
+      "launch": {
+        "title": "Pronto para a demo",
+        "body": "O workspace fictício está apresentado. Nenhum ambiente foi provisionado."
+      }
+    }
+  },
+  "audit": {
+    "title": "Auditoria",
+    "description": "Trilha de quem fez o quê. Os eventos são de exemplo.",
+    "action": {
+      "refund": "registrou um estorno em {target}",
+      "invite": "convidou {target}",
+      "role": "alterou o papel {target}",
+      "login": "entrou no {target}",
+      "export": "exportou {target}"
+    }
+  },
+  "maintenance": {
+    "title": "Manutenção",
+    "description": "Prévia da tela para quando o produto estiver fora do ar.",
+    "headline": "Voltamos em breve",
+    "body": "Estamos em manutenção programada. Seus dados ficam onde estão.",
+    "window": "Janela ilustrativa: 28 de novembro, 22h às 23h."
+  }
+}
