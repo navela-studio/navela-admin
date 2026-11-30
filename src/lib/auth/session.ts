@@ -1,6 +1,7 @@
 import "server-only";
 
 import { getIronSession, type SessionOptions } from "iron-session";
+import { connection } from "next/server";
 import { cookies } from "next/headers";
 import { SESSION_COOKIE } from "./constants";
 import { resolveSessionPassword } from "./secret";
@@ -23,6 +24,9 @@ export const sessionOptions: SessionOptions = {
 };
 
 async function ironSession() {
+  // iron-session checks the seal clock with Date.now() before it reads the
+  // cookie. Cache Components treat that as a prerender, so wait for the request.
+  await connection();
   return getIronSession<SessionData>(await cookies(), sessionOptions);
 }
 

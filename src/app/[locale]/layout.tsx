@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { hasLocale } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -11,7 +12,27 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export default async function LocaleLayout({
+export default function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  return (
+    <Suspense
+      fallback={
+        <div className="grid min-h-svh place-items-center bg-background font-heading text-2xl text-foreground">
+          Navela
+        </div>
+      }
+    >
+      <LocaleFrame params={params}>{children}</LocaleFrame>
+    </Suspense>
+  );
+}
+
+async function LocaleFrame({
   children,
   params,
 }: {
