@@ -44,3 +44,14 @@ dist-lite/
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local coding-agent notes. Not part of the product.
+.cursor/
+.claude/
+.codex/
+.cursorrules
+.cursorignore
+.github/copilot-instructions.md
+AGENTS.md
+CODEX.md
+CLAUDE.md

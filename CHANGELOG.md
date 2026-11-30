@@ -15,7 +15,6 @@ As datas seguem o que entrou no `main`. Nenhuma versão foi publicada num regist
 
 - Guias em pt-BR, es e en: instalação, Lite e Pro, temas, i18n, AuthAdapter e provedores.
 - `llms.txt`.
-- Skills em `.cursor/skills` para tela, tradução e provedor de pagamento.
 - `LICENSE` com MIT no recorte Lite, e `COMMERCIAL-LICENSE.md` como rascunho da Pro (Solo, Studio, Business).
 - Rascunho de vitrine em `docs/store/listing.md`. A venda não está aberta.
 
