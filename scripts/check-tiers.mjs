@@ -36,4 +36,4 @@ for (const file of walk(path.join(root, "src"))) {
 }
 
 if (failed) process.exit(1);
-console.log("Lite files do not import Pro modules");
+console.log("Public files do not import Pro modules");

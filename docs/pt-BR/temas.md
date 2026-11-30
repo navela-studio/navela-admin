@@ -2,7 +2,7 @@
 
 Duas paletas, cada uma com claro, escuro e sistema.
 
-**Navela** é o padrão: papel quente, sidebar em tinta, acento terracota. **Neutra** é a paleta internacional, mais fria. O controle da paleta só aparece quando `NEXT_PUBLIC_NAVELA_TIER` não é `lite`. A escolha fica em `localStorage`, na chave `navela-palette` (`navela` ou `neutral`), e vira `data-palette="neutral"` no `<html>`. Claro e escuro usam `next-themes` com a estratégia `class`.
+**Navela** é o padrão: papel quente, sidebar em tinta, acento terracota. **Neutra** é a paleta internacional, mais fria. O controle da paleta só aparece quando `NEXT_PUBLIC_NAVELA_TIER` é `pro`. A escolha fica em `localStorage`, na chave `navela-palette` (`navela` ou `neutral`), e vira `data-palette="neutral"` no `<html>`. Claro e escuro usam `next-themes` com a estratégia `class`.
 
 Os tokens estão em `src/app/globals.css`, em `oklch`. A neutra está em `:root[data-palette="neutral"]` e `.dark[data-palette="neutral"]`.
 

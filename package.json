@@ -1,5 +1,5 @@
 {
-  "name": "navela-admin-lite",
+  "name": "navela-admin",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -54,5 +54,5 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },
-  "description": "Navela Admin Lite, the MIT admin kit. Pro is a separate product and is not in this tree."
+  "description": "Navela Admin, the MIT admin kit. Pro is a separate product and is not in this tree."
 }

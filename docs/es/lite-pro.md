@@ -1,6 +1,6 @@
-# Lite y Pro
+# Navela Admin y Pro
 
-Este repositorio es Lite, bajo los términos MIT de `LICENSE`. La marca Navela no entra en esa concesión.
+Este repositorio es Navela Admin, bajo los términos MIT de `LICENSE`. La marca Navela no entra en esa concesión.
 
 Pro es un producto comercial aparte, de Navela Studio. No está en este árbol. No hay código de Pro, ruta de webhook ni archivo de licencia comercial aquí.
 
@@ -8,7 +8,7 @@ Pro es un producto comercial aparte, de Navela Studio. No está en este árbol. 
 
 Resumen, clientes, formularios, ajustes, perfil, cobro estático, página en blanco, estados vacíos, acceso, registro, restablecimiento de contraseña, 404 y 500. Los campos de Brasil (CPF, CNPJ, CEP, teléfono, real) y el banner de consentimiento entran juntos.
 
-`NEXT_PUBLIC_NAVELA_TIER` es `lite`. La navegación no lista pantallas Pro.
+La navegación no lista pantallas Pro. Define `NEXT_PUBLIC_NAVELA_TIER=pro` solo en un árbol que las contenga.
 
 ## Qué añade Pro, en otro lugar
 

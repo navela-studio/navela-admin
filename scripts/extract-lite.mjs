@@ -41,7 +41,7 @@ function walk(dir, files = []) {
 }
 
 const files = walk(root);
-console.log(`${files.length} files in the Lite extract`);
+console.log(`${files.length} files in the public extract`);
 
 if (!write) {
   console.log("Dry run. Pass --write to copy into dist-lite/.");
@@ -80,8 +80,8 @@ if (pruned.status !== 0) process.exit(pruned.status ?? 1);
 
 const pkgPath = path.join(out, "package.json");
 const pkg = JSON.parse(readFileSync(pkgPath, "utf8"));
-pkg.name = "navela-admin-lite";
-pkg.description = "Navela Admin Lite, the MIT admin kit. Pro is a separate product and is not in this tree.";
+pkg.name = "navela-admin";
+pkg.description = "Navela Admin, the MIT admin kit. Pro is a separate product and is not in this tree.";
 pkg.scripts.test =
   "node --experimental-strip-types --test src/lib/br/documents.test.ts src/lib/auth/secret.test.ts src/lib/security/headers.test.ts";
 delete pkg.scripts["extract:lite"];

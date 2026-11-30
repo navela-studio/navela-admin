@@ -228,7 +228,7 @@
   "billing": {
     "title": "Billing",
     "description": "A static plan screen for your customer's product. Provider charges are in Pro.",
-    "staticNote": "Static Lite screen. Provider charges live in Pro.",
+    "staticNote": "Static screen. Provider charges live in Pro.",
     "current": "Current plan",
     "plan": "Studio",
     "cycle": "per month",
@@ -403,7 +403,7 @@
   },
   "pro": {
     "lockedTitle": "This screen is Pro",
-    "lockedBody": "With NEXT_PUBLIC_NAVELA_TIER=lite it stays behind this notice. In the public cut, the folder leaves the repository."
+    "lockedBody": "This screen is not part of this install. Provider features live in Pro."
   },
   "common": {
     "close": "Close"

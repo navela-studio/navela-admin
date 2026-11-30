@@ -228,7 +228,7 @@
   "billing": {
     "title": "Cobros",
     "description": "Pantalla estática del plan del producto de tu cliente. El cobro con proveedor está en Pro.",
-    "staticNote": "Interfaz estática de Lite. El cobro con proveedor está en Pro.",
+    "staticNote": "Interfaz estática. El cobro con proveedor está en Pro.",
     "current": "Plan actual",
     "plan": "Estudio",
     "cycle": "al mes",
@@ -403,7 +403,7 @@
   },
   "pro": {
     "lockedTitle": "Esta pantalla es de Pro",
-    "lockedBody": "Con NEXT_PUBLIC_NAVELA_TIER=lite queda detrás de este aviso. En el recorte público, la carpeta sale del repositorio."
+    "lockedBody": "Esta pantalla no forma parte de esta instalación. Las funciones de proveedor están en Pro."
   },
   "common": {
     "close": "Cerrar"

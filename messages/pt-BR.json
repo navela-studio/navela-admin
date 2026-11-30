@@ -228,7 +228,7 @@
   "billing": {
     "title": "Cobrança",
     "description": "Tela estática do plano do produto do seu cliente. A cobrança com provedor fica na Pro.",
-    "staticNote": "Interface estática do Lite. A cobrança com provedor fica na Pro.",
+    "staticNote": "Interface estática. A cobrança com provedor fica na Pro.",
     "current": "Plano atual",
     "plan": "Estúdio",
     "cycle": "por mês",
@@ -403,7 +403,7 @@
   },
   "pro": {
     "lockedTitle": "Esta tela é do Pro",
-    "lockedBody": "Com NEXT_PUBLIC_NAVELA_TIER=lite ela fica atrás deste aviso. No recorte público, a pasta some do repositório."
+    "lockedBody": "Esta tela não faz parte desta instalação. Os recursos de provedor ficam na Pro."
   },
   "common": {
     "close": "Fechar"

@@ -2,7 +2,7 @@
 
 Two palettes, each with light, dark, and system.
 
-**Navela** is the default: warm paper, ink sidebar, terracotta accent. **Neutral** is the cooler international palette. The palette control is shown only when `NEXT_PUBLIC_NAVELA_TIER` is not `lite`. The choice is stored in `localStorage` under `navela-palette` (`navela` or `neutral`) and applied as `data-palette="neutral"` on `<html>`. Light and dark use `next-themes` with the `class` strategy.
+**Navela** is the default: warm paper, ink sidebar, terracotta accent. **Neutral** is the cooler international palette. The palette control is shown only when `NEXT_PUBLIC_NAVELA_TIER` is `pro`. The choice is stored in `localStorage` under `navela-palette` (`navela` or `neutral`) and applied as `data-palette="neutral"` on `<html>`. Light and dark use `next-themes` with the `class` strategy.
 
 Tokens live in `src/app/globals.css` as `oklch` variables. The neutral overrides are under `:root[data-palette="neutral"]` and `.dark[data-palette="neutral"]`.
 

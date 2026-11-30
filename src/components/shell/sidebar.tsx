@@ -164,7 +164,8 @@ export function SidebarFrame({
       <div className="flex-1 overflow-y-auto px-3 pb-4">{children}</div>
       <div className="grid gap-2 border-t border-sidebar-border p-3">
         <p className={cn("px-2 text-[11px] text-sidebar-foreground/75", collapsed && "sr-only")}>
-          {t("studio")} · {tier === "pro" ? "Pro" : "Lite"}
+          {t("studio")}
+          {tier === "pro" ? " · Pro" : ""}
         </p>
         {onToggle ? (
           <Button

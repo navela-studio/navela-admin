@@ -1,13 +1,9 @@
 Navela Admin licensing
 ========================
 
-This repository contains two products. Read this file before copying code out.
+This repository is Navela Admin. Read this file before copying code out.
 
-Lite
-----
-
-The Lite extract produced by `npm run extract:lite` is licensed under the
-MIT License below. That extract is the tree written to `dist-lite/`.
+The code in this repository is licensed under the MIT License below.
 
 The MIT grant does not include the Navela name, the Navela mark, or any
 other trademark of Navela Studio.

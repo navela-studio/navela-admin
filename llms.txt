@@ -1,6 +1,6 @@
-# Navela Admin Lite
+# Navela Admin
 
-> MIT admin kit for SaaS and internal systems. Portuguese is the default. This repository is Lite only. Pro is a separate commercial product and is not in this tree.
+> MIT admin kit for SaaS and internal systems. Portuguese is the default. Pro is a separate commercial product and is not in this tree.
 
 Demo sign-in: `ana.costa@demo.navela` / `navela-demo`.
 
@@ -8,7 +8,7 @@ Demo sign-in: `ana.costa@demo.navela` / `navela-demo`.
 
 - [Index](docs/README.md)
 - [Install](docs/en/install.md)
-- [Lite and Pro](docs/en/lite-vs-pro.md)
+- [This repository and Pro](docs/en/lite-vs-pro.md)
 - [Theming](docs/en/theming.md)
 - [i18n](docs/en/i18n.md)
 - [AuthAdapter](docs/en/auth.md)

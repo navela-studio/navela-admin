@@ -1,8 +1,8 @@
-# Navela Admin Lite
+# Navela Admin
 
 Admin kit for people building SaaS and internal systems, by [Navela Studio](https://www.navela.studio). Portuguese is the default. Spanish and English are included, along with CPF, CNPJ, CEP, phone, and BRL.
 
-This repository is the Lite extract. It is licensed under the MIT terms in `LICENSE`. The Navela trademark is not part of that grant.
+This repository is licensed under the MIT terms in `LICENSE`. The Navela trademark is not part of that grant.
 
 Pro (analytics, CRM, store, finance, kanban, roles, invoices, onboarding, audit, maintenance, the neutral palette, LGPD screens, Pix and boleto UI, the NF-e mock, and payment providers) is a separate commercial product. It is not in this tree.
 
