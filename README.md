@@ -27,6 +27,6 @@ npm run check:audit
 npm run build
 ```
 
-Set `AUTH_SECRET` to 32 or more characters before any real deploy. A production server refuses to start on the demo fallback. On plain HTTP with `next start`, set `NAVELA_COOKIE_INSECURE=1` or the session cookie will not be stored. Leave that variable empty behind HTTPS.
+Set `AUTH_SECRET` to 32 or more characters before any real deploy. A production server refuses to start on the demo fallback: `next start` exits on boot with an error (`src/instrumentation.ts`). On plain HTTP with `next start`, set `NAVELA_COOKIE_INSECURE=1` or the session cookie will not be stored. Leave that variable empty behind HTTPS.
 
 Guides: [docs/README.md](docs/README.md). Short map for agents: [llms.txt](llms.txt).

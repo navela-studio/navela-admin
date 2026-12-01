@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { DEV_SESSION_PASSWORD, resolveSessionPassword } from "./secret.ts";
+import { bootSecretProblem, DEV_SESSION_PASSWORD, resolveSessionPassword } from "./secret.ts";
 
 const longSecret = "x".repeat(32);
 
@@ -25,5 +25,16 @@ describe("session secret", () => {
       () => resolveSessionPassword({ NODE_ENV: "production", npm_lifecycle_event: "start" }),
       /AUTH_SECRET/,
     );
+  });
+
+  it("reports a boot problem for a production server without a long secret", () => {
+    assert.match(bootSecretProblem({ NODE_ENV: "production" }) ?? "", /AUTH_SECRET/);
+    assert.match(bootSecretProblem({ NODE_ENV: "production", AUTH_SECRET: "short" }) ?? "", /AUTH_SECRET/);
+  });
+
+  it("boots with a long secret, in development, and during the build", () => {
+    assert.equal(bootSecretProblem({ NODE_ENV: "production", AUTH_SECRET: longSecret }), null);
+    assert.equal(bootSecretProblem({ NODE_ENV: "development" }), null);
+    assert.equal(bootSecretProblem({ NODE_ENV: "production", NEXT_PHASE: "phase-production-build" }), null);
   });
 });
